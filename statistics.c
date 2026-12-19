@@ -1,6 +1,6 @@
 #include <math.h>
 
-#include "data.h"
+#include "statistics.h"
 
 bool is_valid(double value){
     return isfinite(value) != 0;
