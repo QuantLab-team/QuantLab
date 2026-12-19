@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" id="html-root">
+    <head id="document-head">
+        <meta id="meta-charset" charset="UTF-8">
+        <meta id="meta-viewport" name="viewport" content="width=device-width, initial-scale=1">
+        <title id="document-title">QuantLab | Strategy Backtester</title>
+        <link id="main-stylesheet" rel="stylesheet" href="style.css">
+    </head>
+
+    <body id="page-body">
+        <header id="site-header">
+            <div id="brand" class="brand">QUANT<span id="brand-accent">LAB</span></div>
+            <div id="report-type" class="muted">RESEARCH / BACKTEST REPORT</div>
+        </header>
+
+        <main id="main-content">
+            <div id="stage-label" class="eyebrow">STRATEGY RESEARCH · STAGE 01</div>
+            <h1 id="page-title">Trading strategy overview</h1>
+            <p id="strategy-summary" class="muted">
+                Moving Average Crossover · Demo Asset · January–June
+            </p>
+            <p id="prototype-notice" class="notice">
+                Static prototype — illustrative data, not actual market results.
+            </p>
+
+            <section id="performance-metrics" class="metrics" aria-label="Performance metrics">
+                <article id="initial-capital">
+                    <small id="initial-capital-label">INITIAL CAPITAL</small>
+                    <strong id="initial-capital-value">$10,000</strong>
+                </article>
+
+                <article id="final-capital">
+                    <small id="final-capital-label">FINAL CAPITAL</small>
+                    <strong id="final-capital-value">$11,200</strong>
+                </article>
+
+                <article id="total-return">
+                    <small id="total-return-label">TOTAL RETURN</small>
+                    <strong id="total-return-value" class="positive">+12.0%</strong>
+                </article>
+
+                <article id="max-drawdown">
+                    <small id="max-drawdown-label">MAX DRAWDOWN</small>
+                    <strong id="max-drawdown-value" class="negative">−4.0%</strong>
+                </article>
+            </section>
+
+            <section id="portfolio-performance-panel" class="panel">
+                <h2 id="portfolio-performance-title">Portfolio performance</h2>
+                <p id="portfolio-performance-description" class="muted">
+                    Illustrative month-end portfolio values (USD)
+                </p>
+
+                <div id="chart-legend" class="legend">
+                    <span id="strategy-legend">● Strategy</span>
+                    <span id="benchmark-legend">● Buy &amp; hold</span>
+                </div>
+
+                <svg
+                    id="performance-chart"
+                    viewBox="0 0 760 280"
+                    role="img"
+                    aria-label="Strategy grows from 10000 to 11200 dollars; benchmark grows to 10600 dollars"
+                >
+                    <g id="chart-gridlines" class="gridlines">
+                        <path id="chart-grid-path" d="M65 30H735 M65 80H735 M65 130H735 M65 180H735 M65 230H735"/>
+                    </g>
+
+                    <g id="chart-axis-labels" class="axis">
+                        <text id="axis-y-11200" x="5" y="35">11,200</text>
+                        <text id="axis-y-10800" x="5" y="85">10,800</text>
+                        <text id="axis-y-10400" x="5" y="135">10,400</text>
+                        <text id="axis-y-10000" x="5" y="185">10,000</text>
+                        <text id="axis-y-9600" x="5" y="235">9,600</text>
+
+                        <text id="axis-x-jan" x="65" y="260">Jan</text>
+                        <text id="axis-x-feb" x="199" y="260">Feb</text>
+                        <text id="axis-x-mar" x="333" y="260">Mar</text>
+                        <text id="axis-x-apr" x="467" y="260">Apr</text>
+                        <text id="axis-x-may" x="601" y="260">May</text>
+                        <text id="axis-x-jun" x="710" y="260">Jun</text>
+                    </g>
+
+                    <path
+                        id="strategy-area"
+                        class="area"
+                        d="M65 180 L199 130 L333 117.5 L467 170 L601 80 L735 30 V230 H65Z"
+                    />
+
+                    <polyline
+                        id="benchmark-line"
+                        class="benchmark"
+                        points="65,180 199,155 333,142.5 467,167.5 601,130 735,105"
+                    />
+
+                    <polyline
+                        id="strategy-line"
+                        class="strategy"
+                        points="65,180 199,130 333,117.5 467,170 601,80 735,30"
+                    />
+                </svg>
+            </section>
+
+            <div id="details-section" class="details">
+                <section id="strategy-config-panel" class="panel">
+                    <h2 id="strategy-config-title">Strategy configuration</h2>
+
+                    <dl id="strategy-config-list">
+                        <dt id="strategy-name-label">Strategy</dt>
+                        <dd id="strategy-name-value">Moving average crossover</dd>
+
+                        <dt id="fast-window-label">Fast window</dt>
+                        <dd id="fast-window-value">10 days</dd>
+
+                        <dt id="slow-window-label">Slow window</dt>
+                        <dd id="slow-window-value">30 days</dd>
+
+                        <dt id="config-initial-capital-label">Initial capital</dt>
+                        <dd id="config-initial-capital-value">$10,000</dd>
+
+                        <dt id="benchmark-return-label">Benchmark return</dt>
+                        <dd id="benchmark-return-value">+6.0%</dd>
+                    </dl>
+                </section>
+
+                <section id="monthly-values-panel" class="panel">
+                    <h2 id="monthly-values-title">Monthly portfolio values</h2>
+
+                    <table id="monthly-values-table">
+                        <thead id="monthly-values-head">
+                            <tr id="monthly-values-header-row">
+                                <th id="month-header">Month</th>
+                                <th id="strategy-header">Strategy</th>
+                                <th id="benchmark-header">Benchmark</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="monthly-values-body">
+                            <tr id="row-jan">
+                                <td id="jan-month">Jan</td>
+                                <td id="jan-strategy-value">$10,000</td>
+                                <td id="jan-benchmark-value">$10,000</td>
+                            </tr>
+
+                            <tr id="row-feb">
+                                <td id="feb-month">Feb</td>
+                                <td id="feb-strategy-value">$10,400</td>
+                                <td id="feb-benchmark-value">$10,200</td>
+                            </tr>
+
+                            <tr id="row-mar">
+                                <td id="mar-month">Mar</td>
+                                <td id="mar-strategy-value">$10,500</td>
+                                <td id="mar-benchmark-value">$10,300</td>
+                            </tr>
+
+                            <tr id="row-apr">
+                                <td id="apr-month">Apr</td>
+                                <td id="apr-strategy-value">$10,080</td>
+                                <td id="apr-benchmark-value">$10,100</td>
+                            </tr>
+
+                            <tr id="row-may">
+                                <td id="may-month">May</td>
+                                <td id="may-strategy-value">$10,800</td>
+                                <td id="may-benchmark-value">$10,400</td>
+                            </tr>
+
+                            <tr id="row-jun">
+                                <td id="jun-month">Jun</td>
+                                <td id="jun-strategy-value">$11,200</td>
+                                <td id="jun-benchmark-value">$10,600</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+
+            <footer id="site-footer">
+                QuantLab · Algorithmic Trading Backtester in C · University project prototype
+            </footer>
+        </main>
+    </body>
+</html>
