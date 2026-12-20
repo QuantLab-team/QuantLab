@@ -20,6 +20,6 @@ bool find_max(const double values[], size_t size, double *result);
 
 bool sort_array(double values[], size_t size);
 
-bool calculate_percentgae_change(double old_value, double new_value, double *result);
+bool calculate_percentage_change(double old_value, double new_value, double *result);
 
 #endif

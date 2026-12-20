@@ -2,7 +2,7 @@
 
 #include "statistics.h"
 
-bool is_valid(double value){
+bool is_valid_number(double value){
     return isfinite(value) != 0;
 }
 
@@ -37,7 +37,7 @@ bool calculate_sum(const double values[], size_t size, double *result){
     return true;
 }
 
-bool test_calculate_average(const double values[], size_t size, double *result){
+bool calculate_average(const double values[], size_t size, double *result){
     double sum;
 
     if(result == NULL || !calculate_sum(values, size, &sum)){
